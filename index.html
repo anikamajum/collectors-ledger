@@ -47,6 +47,9 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
  .cover{left:calc(50% - 2px)!important}
  .spread{grid-template-columns:1fr 1fr!important}
  .spread .page:first-child{border-radius:6px 0 0 6px;box-shadow:inset -24px 0 30px -18px rgba(60,30,10,.5),inset 0 0 60px rgba(120,80,30,.25)}
+ .book:not(.closed) .stack{clip-path:polygon(0 0,100% 0,100% 100%,77% calc(100% - 1px),64% calc(100% - 3px),56% calc(100% - 6px),52% calc(100% - 8.5px),50% calc(100% - 10px),48% calc(100% - 8.5px),44% calc(100% - 6px),36% calc(100% - 3px),23% calc(100% - 1px),0 100%)}
+ .spread .page:first-child{clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),96% calc(100% - 5px),88% calc(100% - 2.5px),75% calc(100% - 1px),55% 100%,0 100%)}
+ .spread .page:nth-child(2){clip-path:polygon(0 0,100% 0,100% 100%,45% 100%,25% calc(100% - 1px),12% calc(100% - 2.5px),4% calc(100% - 5px),0 calc(100% - 8px))}
  .spread .page:nth-child(2){border-radius:0 6px 6px 0;box-shadow:inset 24px 0 30px -18px rgba(60,30,10,.5),inset 0 0 60px rgba(120,80,30,.25)}
 }
 .leaves{position:absolute;inset:0;z-index:1}.spread{position:absolute;inset:0;display:grid;grid-template-columns:1fr}
